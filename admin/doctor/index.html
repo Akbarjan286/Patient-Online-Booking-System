@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Doctors - PatientBooking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-gray-100 flex">
+    <!-- Sidebar -->
+    <aside class="w-64 bg-white h-screen shadow-md p-6">
+      <h2 class="text-2xl font-bold text-blue-700 flex items-center">
+        <i class="fas fa-user-shield text-blue-600 mr-2"></i>Admin Panel
+      </h2>
+      <nav class="mt-10 space-y-4">
+        <a
+          href="/admin/index.html"
+          class="flex items-center text-gray-700 hover:text-blue-600"
+        >
+          <i class="fas fa-chart-line mr-3"></i>Dashboard
+        </a>
+        <a
+          href="/admin/doctor/index.html"
+          class="flex items-center text-blue-600 text-blue-600 font-bold"
+        >
+          <i class="fas fa-user-md mr-3"></i>Manage Doctors
+        </a>
+        <a
+          href="/admin/patient/index.html"
+          class="flex items-center text-gray-700 hover:text-blue-600"
+        >
+          <i class="fas fa-users mr-3"></i>Manage Patients
+        </a>
+        <a
+          href="/admin/totalAppointment/index.html"
+          class="flex items-center text-gray-700 hover:text-blue-600"
+        >
+          <i class="fas fa-calendar-check mr-3"></i>Appointments
+        </a>
+
+        <button
+          id="logoutAdmin"
+          class="flex items-center text-red-600 font-semibold mt-8"
+        >
+          <i class="fas fa-sign-out-alt mr-2"></i>Logout
+        </button>
+      </nav>
+    </aside>
+
+
+    <main class="flex-1 p-6">
+      
+      <h2 class="text-2xl font-bold mb-6 text-gray-800 flex items-center">
+        <i class="fas fa-user-md mr-2"></i> Manage Doctors
+      </h2>
+
+      <div class="bg-white shadow p-6 rounded-lg mb-8">
+        <h3 class="text-xl font-bold mb-4 text-gray-700">Add New Doctor</h3>
+
+        <form id="doctorForm" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input
+            type="text"
+            id="docName"
+            placeholder="Doctor Name"
+            class="border rounded p-2 w-full"
+            required
+          />
+
+          <input
+            type="text"
+            id="docSpeciality"
+            placeholder="Speciality (e.g., Cardiologist)"
+            class="border rounded p-2 w-full"
+            required
+          />
+
+          <input
+            type="text"
+            id="docContact"
+            placeholder="Contact Number"
+            class="border rounded p-2 w-full"
+            required
+          />
+
+          <button
+            type="submit"
+            class="bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 col-span-1 md:col-span-3"
+          >
+            Add Doctor
+          </button>
+        </form>
+      </div>
+
+      
+      <div class="bg-white p-6 shadow rounded-lg">
+        <h3 class="text-xl font-bold mb-4 text-gray-800">Doctors List</h3>
+
+        <table class="w-full border-collapse">
+          <thead>
+            <tr class="bg-gray-200 text-left">
+              <th class="p-3">Name</th>
+              <th class="p-3">Speciality</th>
+              <th class="p-3">Contact</th>
+              <th class="p-3">Action</th>
+            </tr>
+          </thead>
+          <tbody id="doctorTable">
+            
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

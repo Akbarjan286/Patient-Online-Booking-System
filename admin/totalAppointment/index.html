@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Appointments - PatientBooking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-gray-100 flex">
+    <aside class="w-64 bg-white h-screen shadow-md p-6">
+      <h2 class="text-2xl font-bold text-blue-700 flex items-center">
+        <i class="fas fa-user-shield text-blue-600 mr-2"></i>Admin Panel
+      </h2>
+      <nav class="mt-10 space-y-4">
+        <a
+          href="/admin/index.html"
+          class="flex items-center text-gray-700 hover:text-blue-600"
+        >
+          <i class="fas fa-chart-line mr-3"></i>Dashboard
+        </a>
+        <a
+          href="/admin/doctor/index.html"
+          class="flex items-center text-gray-700 hover:text-blue-600"
+        >
+          <i class="fas fa-user-md mr-3"></i>Manage Doctors
+        </a>
+        <a
+          href="/admin/patient/index.html"
+          class="flex items-center text-gray-700 hover:text-blue-600"
+        >
+          <i class="fas fa-users mr-3"></i>Manage Patients
+        </a>
+        <a
+          href="/admin/totalAppointment/index.html"
+          class="flex items-center text-blue-600 font-bold"
+        >
+          <i class="fas fa-calendar-check mr-3"></i>Appointments
+        </a>
+
+        <button
+          id="logoutAdmin"
+          class="flex items-center text-red-600 font-semibold mt-8"
+        >
+          <i class="fas fa-sign-out-alt mr-2"></i>Logout
+        </button>
+      </nav>
+    </aside>
+
+    <main class="flex-1 p-6">
+      <h1 class="text-2xl font-bold mb-6">Manage Appointments</h1>
+
+      <div class="bg-white p-6 shadow rounded-lg">
+        <table class="w-full">
+          <thead>
+            <tr class="bg-gray-200">
+              <th class="p-3 text-left">Patient</th>
+              <th class="p-3 text-left">Doctor</th>
+              <th class="p-3 text-left">Date</th>
+              <th class="p-3 text-left">Actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="AppointmentTable"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

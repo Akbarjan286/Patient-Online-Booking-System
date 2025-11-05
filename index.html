@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patient Booking System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+   
+  </head>
+
+  <body class="bg-gray-50">
+   
+    <nav class="bg-[#EFECE3] shadow-md">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <div class="flex items-center">
+         <i class="fas fa-user-md text-blue-600 text-2xl mr-2"></i>
+          <span class="text-xl font-bold text-blue-800">PatienBooking</span>
+        </div>
+
+        <div class="hidden md:flex space-x-6" id="navLinks">
+          <a href="#home" class="text-blue-600 font-medium">Home</a>
+          <a href="#about" class="text-gray-600 hover:text-blue-600">About</a>
+          <a href="#services" class="text-gray-600 hover:text-blue-600"
+            >Services</a
+          >
+          <a
+            id="navAppointments"
+            href="./appointment/my-appointment.html"
+            class="text-gray-600 hover:text-blue-600"
+            >My Appointments</a
+          >
+        </div>
+
+       
+        <div class="flex items-center space-x-4">
+          
+          <div id="guestMenu" class="flex space-x-4">
+            <a href="./login/login.html" class="bg-blue-600 text-white px-4 py-2 rounded-md font-medium hover:bg-blue-700"
+              >Login</a
+            >
+            <a
+              href="./signup/signup.html"
+              class="bg-blue-600 text-white px-4 py-2 rounded-md font-medium hover:bg-blue-700"
+              >Sign Up</a
+            >
+          </div>
+
+          
+          <div id="userMenu" class="hidden flex items-center space-x-3">
+            <span id="userName" class="font-medium text-gray-700"></span>
+            <button
+              id="logoutBtn"
+              class="bg-red-500 text-white px-3 py-1 rounded-md hover:bg-red-600"
+            >
+              Logout
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+   
+    <section id="home" class="bg-white py-20 relative overflow-hidden">
+
+  <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+    
+    <div class="text-left ml-8">
+      <p class="text-sm text-blue-600 font-semibold mb-2 uppercase tracking-wide">
+        Welcome to PatientBooking
+      </p>
+
+      <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+        In Pursuit Of<br />
+        Better Health <span class="text-blue-600">Solution.</span>
+      </h1>
+
+      <p class="text-gray-600 text-lg mb-8 max-w-md">
+        Book appointments easily with trusted doctors and healthcare experts.
+        Your health journey begins here with fast, safe & modern care services.
+      </p>
+
+      <a 
+        href="./booking/book-appointment.html"
+        class="inline-flex items-center bg-blue-600 text-white px-6 py-3 rounded-full font-medium hover:bg-blue-700 transition shadow-lg hover:shadow-blue-300"
+      >
+        <i class="fas fa-calendar-check mr-2"></i> Book Appointment
+      </a>
+    </div>
+
+    <div class="flex justify-center">
+      <img 
+        src="https://static.vecteezy.com/system/resources/previews/020/372/427/non_2x/female-doctor-is-diagnosing-elderly-male-patients-free-vector.jpg" 
+        alt="Medical Family"
+        class=" w-full max-w-lg `object-cover"
+      />
+    </div>
+  </div>
+</section>
+
+
+    <section id="about" class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+          About PatientBooking
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-2xl font-semibold mb-4 text-blue-700">
+              Our Mission
+            </h3>
+            <p class="text-gray-600 mb-6">
+              At PatientBooking, we believe healthcare should be accessible, convenient, and personal. Our platform connects patients with trusted providers so managing your health is simple.
+
+            <p class="text-gray-600">
+              Use our intuitive booking system to schedule appointments, get timely reminders, and keep all your medical visits organized in one place.
+            </p>
+          </div>
+          <div class="bg-blue-50 p-6 rounded-lg">
+            <h3 class="text-2xl font-semibold mb-4 text-blue-700">
+              Why Choose Us?
+            </h3>
+            <ul class="text-gray-600 space-y-3">
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Easy online appointment booking</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Wide network of qualified doctors</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>Secure and confidential</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                <span>24/7 customer support</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="services" class="py-16 bg-gray-100">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+          Our Services
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <i class="fas fa-calendar-check text-blue-600 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3 text-gray-800">
+              Easy Booking
+            </h3>
+            <p class="text-gray-600">
+              Book appointments with your preferred doctors in just a few
+              clicks.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <i class="fas fa-user-md text-blue-600 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3 text-gray-800">
+              Expert Doctors
+            </h3>
+            <p class="text-gray-600">
+              Access to a network of qualified and experienced healthcare
+              professionals.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md text-center">
+            <div
+              class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <i class="fas fa-bell text-blue-600 text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3 text-gray-800">
+              Appointment Reminders
+            </h3>
+            <p class="text-gray-600">
+              Get timely reminders so you never miss an important medical
+              appointment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <footer class="bg-gray-800 text-white py-6 text-center">
+      <p>&copy; 2025 PatienBooking.</p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
